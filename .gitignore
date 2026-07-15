@@ -1,0 +1,21 @@
+# QGIS temporary files
+*.qgz~
+*.qgs~
+*.aux.xml
+*.ovr
+
+# Large raster files
+data/raw/*.tif
+data/raw/*.tiff
+data/interim/*.tif
+data/interim/*.tiff
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
