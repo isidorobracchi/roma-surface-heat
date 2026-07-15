@@ -66,104 +66,7 @@
         "reversescale": false,
         "showscale": false
       },
-      "name": "",
-      "opacity": 0.55,
-      "orientation": "v",
-      "text": [],
-      "textposition": "auto",
-      "x": [
-        "Torre Angela",
-        "Torre Maura",
-        "Centro Direzionale Centocelle",
-        "Giardinetti-Tor Vergata",
-        "Gregna",
-        "Romanina",
-        "Tor Sapienza",
-        "Ciampino",
-        "Omo",
-        "Casetta Mistica"
-      ],
-      "y": [
-        47.52128973616307,
-        47.61204460896893,
-        47.6177939374771,
-        47.66313587566857,
-        47.673059720030274,
-        47.68104626839621,
-        47.69805019398026,
-        47.78922868970483,
-        48.22576084816192,
-        48.85130572884599
-      ],
-      "type": "bar"
-    },
-    {
-      "customdata": [
-        "DENOMINAZIONE"
-      ],
-      "ids": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "marker": {
-        "color": "#8ebad9",
-        "colorbar": {
-          "len": 0.8
-        },
-        "colorscale": [
-          [
-            0.0,
-            "rgb(255,255,255)"
-          ],
-          [
-            0.125,
-            "rgb(240,240,240)"
-          ],
-          [
-            0.25,
-            "rgb(217,217,217)"
-          ],
-          [
-            0.375,
-            "rgb(189,189,189)"
-          ],
-          [
-            0.5,
-            "rgb(150,150,150)"
-          ],
-          [
-            0.625,
-            "rgb(115,115,115)"
-          ],
-          [
-            0.75,
-            "rgb(82,82,82)"
-          ],
-          [
-            0.875,
-            "rgb(37,37,37)"
-          ],
-          [
-            1.0,
-            "rgb(0,0,0)"
-          ]
-        ],
-        "line": {
-          "color": "#1f77b4",
-          "width": 0.2
-        },
-        "reversescale": false,
-        "showscale": false
-      },
-      "name": "",
+      "name": "lst_mean",
       "opacity": 0.55,
       "orientation": "v",
       "text": [],
@@ -217,7 +120,6 @@
       "text": "Le 10 zone urbanistiche con la temperatura superficiale media pi\u00f9 alta"
     },
     "xaxis": {
-      "autorange": "reversed",
       "gridcolor": "#bdbfc0",
       "tickfont": {
         "color": "#000000",
